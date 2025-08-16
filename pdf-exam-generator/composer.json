@@ -1,0 +1,16 @@
+{
+    "name": "jules/pdf-exam-generator",
+    "description": "A student learning tool that converts PDF handouts into interactive multiple-choice exams.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Jules",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.1",
+        "smalot/pdfparser": "^2.0"
+    }
+}
